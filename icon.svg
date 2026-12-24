@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="iconClip"><path d="M 256 0 C 495.616 0 512 16.384 512 256 C 512 495.616 495.616 512 256 512 C 16.384 512 0 495.616 0 256 C 0 16.384 16.384 0 256 0 Z"/></clipPath>
+    <linearGradient id="bgGrad" x1="14.64%" y1="14.64%" x2="85.36%" y2="85.36%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="glossGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fgShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#iconClip)">
+    <rect width="512" height="512" fill="url(#bgGrad)"/>
+    
+    <ellipse cx="256" cy="41" rx="368" ry="245" fill="url(#glossGrad)"/>
+    
+    <g transform="translate(256, 256) rotate(0)" filter="url(#fgShadow)">
+      <text x="0" y="-15.4" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="&quot;Pretendard&quot;, &quot;Malgun Gothic&quot;, &quot;맑은 고딕&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-weight="800" font-size="69.8">아이파비콘</text>
+      <text x="0" y="36.3" text-anchor="middle" dominant-baseline="central" fill="#ffffff" fill-opacity="0.88" font-family="&quot;Pretendard&quot;, &quot;Malgun Gothic&quot;, &quot;맑은 고딕&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-weight="700" font-size="26.5">생성기</text>
+    </g>
+    
+    
+  </g>
+</svg>
